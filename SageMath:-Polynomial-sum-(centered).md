@@ -1,4 +1,4 @@
-```
+```python
 # Parameters
 n = 8
 q = (1 << 60) - 1  # 2^60 - 1
